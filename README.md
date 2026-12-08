@@ -1,112 +1,146 @@
-<h1 align="left">Hey, I’m Saad</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+  <img alt="Saad, Software Engineer: backend systems, business automation, native Linux tools" src="./assets/banner-dark.svg" width="100%">
+</picture>
 
-<h3 align="left">
-Backend Software Engineer | Python, FastAPI, NestJS, PostgreSQL & Frappe/ERPNext
-</h3>
-
-<p align="left">
-I build backend systems, business automation, and AI-integrated applications.
-My recent work includes production ERP migration, payroll automation, REST APIs,
-scheduled workflows, authentication, database optimization, and disaster-recovery tooling.
+<p>
+  <a href="https://www.saaadi.dev/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-saaadi.dev-0F766E?style=for-the-badge&labelColor=161B22"></a>
+  <a href="https://www.linkedin.com/in/saaadi/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-saaadi-0F766E?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=161B22"></a>
+  <a href="mailto:chsaad1171@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-chsaad1171-0F766E?style=for-the-badge&logo=gmail&logoColor=white&labelColor=161B22"></a>
+  <a href="https://dev.to/saad_b9c2d26b377f"><img alt="dev.to" src="https://img.shields.io/badge/Writing-dev.to-0F766E?style=for-the-badge&logo=devdotto&logoColor=white&labelColor=161B22"></a>
 </p>
 
-<p align="left">
-I primarily work with Python and TypeScript. I also use React and Next.js when
-a product requires end-to-end delivery.
-</p>
+I build backend services, business automation, and native Linux tools. At work that means production ERP systems on Frappe. Outside work, I build **[Knobu](https://github.com/Saad-1719/knobu)**, a PowerToys-style utility suite for Linux.
 
-<h2 align="left">What I Work On</h2>
+<img src="./assets/divider.svg" width="100%" alt="">
 
-<ul>
-  <li>Backend APIs and database architecture</li>
-  <li>Frappe and ERPNext customization</li>
-  <li>Business-process and scheduled-workflow automation</li>
-  <li>Authentication, authorization, and application security</li>
-  <li>AI, speech-processing, and third-party service integrations</li>
-  <li>Full-stack product development with React and Next.js</li>
-</ul>
+## Featured: Knobu
 
-<h2 align="left">Selected Work</h2>
+<table>
+<tr>
+<td>
 
-<ul>
-  <li>
-    <strong>Frappe ERP Modernization & Payroll Automation</strong><br />
-    Migrated a production Frappe deployment from version 15 to a custom version
-    16 container, developed overtime and payroll automation, and built a tested
-    off-site backup and restoration workflow.
-  </li>
-  <br />
+**PowerToys for Ubuntu and Kubuntu.** A native GTK4 app that brings Windows-style power tools to Linux and works on both Wayland and X11.
 
-  <li>
-    <strong>
-      <a href="https://verbally-frontend.vercel.app/">Verbally</a>
-    </strong><br />
-    An AI-powered English-learning platform with pronunciation assessment,
-    accent-focused feedback, CEFR progression, authentication, and real-time
-    communication. Awarded 2nd position in the Best Final Year Project category
-    at the Bahria University Open House.
-  </li>
-  <br />
+<a href="https://github.com/Saad-1719/knobu/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/Saad-1719/knobu?style=flat-square&color=0F766E&labelColor=161B22"></a>
+<a href="https://github.com/Saad-1719/knobu/releases"><img alt="Release" src="https://img.shields.io/github/v/release/Saad-1719/knobu?style=flat-square&color=0F766E&labelColor=161B22"></a>
+<a href="https://github.com/Saad-1719/knobu/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/github/license/Saad-1719/knobu?style=flat-square&color=0F766E&labelColor=161B22"></a>
 
-  <li>
-    <strong>Nur</strong><br />
-    A scheduled Azkar broadcasting platform with a protected administration
-    dashboard, PostgreSQL-backed delivery history, Cloudflare R2 storage,
-    concurrency controls, and Discord integration.
-  </li>
-  <br />
+| Module | What it does |
+|---|---|
+| **Touchpad Gestures** | Three-finger slide to change volume, tap to mute or play/pause |
+| **Keyboard Manager** | Remap keys and shortcuts in every app, e.g. CapsLock to Ctrl |
+| **Color Picker** | `Super+Shift+C`, click any pixel, HEX/RGB/HSL copied |
+| **Text Extractor** | `Super+Shift+T`, drag over on-screen text, copied via OCR |
+| **Awake** | Keep the machine awake without changing power settings |
 
-  <li>
-    <strong>
-      <a href="https://github.com/Saad-1719/FeelLog-Frontend">FeelLog</a>
-    </strong><br />
-    A mental-wellness journaling application built with React, FastAPI, and
-    PostgreSQL, featuring sentiment analysis and personalized feedback through
-    Hugging Face and Gemini.
-  </li>
-</ul>
+**[Source](https://github.com/Saad-1719/knobu)** &nbsp;·&nbsp; **[Download .deb](https://github.com/Saad-1719/knobu/releases)** &nbsp;·&nbsp; **[Article: key remapping on Wayland](https://dev.to/saad_b9c2d26b377f/i-built-powertoys-for-linux-in-python-heres-how-key-remapping-works-on-wayland-7fc)**
 
-<p align="left">
-  More project details are available on
-  <a href="https://www.saaadi.dev/">my portfolio</a>.
-</p>
+</td>
+</tr>
+</table>
 
-<h2 align="left">Tech Stack</h2>
+<details>
+<summary><b>Architecture</b> &nbsp;<sub>how Knobu works under the hood</sub></summary>
 
-<div align="left">
-  <img
-    src="https://skillicons.dev/icons?i=py,ts,fastapi,nestjs,postgres,mysql,docker,linux,react,nextjs,tailwind,git,github,cloudflare"
-    height="40"
-    alt="Python, TypeScript, FastAPI, NestJS, PostgreSQL, MySQL, Docker, Linux, React, Next.js, Tailwind CSS, Git, GitHub and Cloudflare"
-  />
-</div>
+<br>
 
-<h2 align="left">Connect</h2>
+```mermaid
+flowchart LR
+    UI["Settings app<br/>GTK4 + libadwaita"] -- writes --> CFG[("config.toml")]
+    UI -- systemctl reload --> D["knobu daemon<br/>systemd user service"]
+    CFG --> D
+    D --> G["Touchpad Gestures<br/>evdev"]
+    D --> K["Keyboard Manager<br/>evdev grab to uinput"]
+    D --> A["Awake<br/>logind inhibitors"]
+    D --> S["Color Picker / OCR<br/>xdg-desktop-portal"]
+    G --> AU["PipeWire / PulseAudio<br/>MPRIS over D-Bus"]
+```
 
-<ul>
-  <li><a href="https://www.saaadi.dev/">Portfolio</a></li>
-  <li><a href="https://www.linkedin.com/in/saaadi/">LinkedIn</a></li>
-  <li><a href="mailto:chsaad1171@gmail.com">Email</a></li>
-</ul>
+- **Input:** reads the touchpad and keyboards directly through `evdev`. Remapped keys go out through a `uinput` virtual keyboard, so they behave the same on Wayland and X11.
+- **Audio and media:** volume through `wpctl`/`pactl`, media control through MPRIS on D-Bus. It respects the desktop's over-amplification limit.
+- **Distribution:** ships as a Debian package with a udev rule and a systemd user service.
 
-<h2 align="left">GitHub Activity</h2>
+</details>
 
-<div align="center">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Saad-1719&theme=gotham"
-    alt="Most-used languages"
-  />
-  <br /><br />
-  <a href="https://git.io/streak-stats">
-    <img
-      src="https://streak-stats.demolab.com?user=Saad-1719&theme=github-dark"
-      alt="GitHub contribution streak"
-    />
-  </a>
-</div>
+<img src="./assets/divider.svg" width="100%" alt="">
 
-<br />
+## Selected Work
 
-<div align="center">
-  <img src="game.gif" alt="Space shooter game" />
-</div>
+<details open>
+<summary><b>ERP Modernization and Payroll Automation</b> &nbsp;<sub>Production · Frappe / ERPNext</sub></summary>
+
+<br>
+
+- Migrated a production Frappe deployment from **v15 to a custom v16 container**
+- Built overtime and payroll automation as a custom Frappe app: [`frappe_overtime_management`](https://github.com/Saad-1719/frappe_overtime_management)
+- Set up an **off-site backup and restore workflow, tested end to end**
+
+`Python` `Frappe` `ERPNext` `Docker` `MariaDB`
+
+</details>
+
+<details>
+<summary><b>Verbally</b> &nbsp;<sub>2nd place, Best Final Year Project · Bahria University Open House</sub></summary>
+
+<br>
+
+An AI English-learning platform with pronunciation assessment, accent-focused feedback, CEFR-based progression, authentication, and real-time communication. NestJS backend, a Python speech-processing module, and web and admin frontends.
+
+[Live app](https://verbally-frontend.vercel.app/) &nbsp;·&nbsp; [Admin panel source](https://github.com/Saad-1719/verbally-admin-panel)
+
+`NestJS` `TypeScript` `Python` `PostgreSQL` `React`
+
+</details>
+
+<details>
+<summary><b>Nur</b> &nbsp;<sub>Private · running in production</sub></summary>
+
+<br>
+
+A scheduled Azkar broadcasting platform with a protected admin dashboard, scheduled delivery workflows with concurrency controls, persistent delivery history, object storage, and Discord integration.
+
+`TypeScript` `PostgreSQL` `Cloudflare R2` `Discord API`
+
+</details>
+
+<details>
+<summary><b>FeelLog</b> &nbsp;<sub>AI-assisted wellness journal</sub></summary>
+
+<br>
+
+A journaling app that runs sentiment analysis on each entry and gives personalized feedback.
+
+[Frontend](https://github.com/Saad-1719/FeelLog-Frontend) &nbsp;·&nbsp; [Backend](https://github.com/Saad-1719/FeelLog-Backend)
+
+`React` `FastAPI` `PostgreSQL` `Hugging Face` `Gemini`
+
+</details>
+
+<img src="./assets/divider.svg" width="100%" alt="">
+
+## Toolkit
+
+| | |
+|:--|:--|
+| **Languages** | Python &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; Bash |
+| **Backend** | FastAPI &nbsp;·&nbsp; NestJS &nbsp;·&nbsp; Frappe / ERPNext &nbsp;·&nbsp; REST &nbsp;·&nbsp; Auth and RBAC |
+| **Data** | PostgreSQL &nbsp;·&nbsp; MySQL &nbsp;·&nbsp; MariaDB &nbsp;·&nbsp; Cloudflare R2 |
+| **Linux and Infra** | Docker &nbsp;·&nbsp; systemd &nbsp;·&nbsp; D-Bus &nbsp;·&nbsp; evdev / uinput &nbsp;·&nbsp; Debian packaging |
+| **Desktop** | GTK4 &nbsp;·&nbsp; libadwaita &nbsp;·&nbsp; Wayland &nbsp;·&nbsp; X11 |
+| **Frontend** | React &nbsp;·&nbsp; Next.js &nbsp;·&nbsp; Tailwind CSS |
+
+<details>
+<summary><b>Now building</b></summary>
+
+<br>
+
+- **Knobu:** full Xubuntu and Lubuntu support, a GNOME volume pop-up, Flatpak packaging
+- **Infrastructure:** container networking and self-hosted deployment for ERP workloads
+
+</details>
+
+<img src="./assets/divider.svg" width="100%" alt="">
+
+<p align="center"><sub>Build useful things &nbsp;·&nbsp; Understand how they work &nbsp;·&nbsp; Make them reliable</sub></p>
